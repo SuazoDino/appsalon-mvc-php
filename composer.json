@@ -1,0 +1,23 @@
+{
+    "name": "dinz-24/app-salon_php_mvc_js_sass",
+    "description": "Proeycto PHP 8, MVC, SQL, GULP, SASS",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "MVC\\": "./",
+            "Controllers\\": "./controllers",
+            "Model\\": "./models",
+            "Classes\\": "./classes"
+        }
+    },
+    "authors": [
+        {
+            "name": "Dino Suazo",
+            "email": "dino.suazo.z@uni.pe"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.1",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
